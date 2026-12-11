@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.svg?v=2" width="100%" alt="D3TEC — Sistemas sob medida. Do planejamento à entrega. Empresa Júnior de Ciência da Computação da UERN." />
+<img src="./assets/hero.svg" width="100%" alt="D3TEC — Sistemas sob medida. Do planejamento à entrega. Empresa Júnior de Ciência da Computação da UERN." />
 
 <br><br>
 
@@ -21,7 +21,7 @@
 
 <p>Desenvolvemos desde a presença digital até sistemas internos críticos —<br>sempre com código limpo, arquitetura sólida e foco no negócio.</p>
 
-<img src="./assets/services.svg?v=2" width="100%" alt="Serviços da D3TEC: Aplicações Web, Sites Institucionais, Lojas Virtuais, Landing Pages, Automações e Integrações, Arquitetura e Deploy." />
+<img src="./assets/services.svg" width="100%" alt="Serviços da D3TEC: Aplicações Web, Sites Institucionais, Lojas Virtuais, Landing Pages, Automações e Integrações, Arquitetura e Deploy." />
 
 <br><br>
 
