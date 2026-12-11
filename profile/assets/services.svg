@@ -18,7 +18,8 @@
     @media (prefers-reduced-motion: reduce) { .card { animation: none !important; opacity: 1 !important; } }
   </style>
   <rect x="0.5" y="0.5" width="1199" height="383" rx="18" fill="url(#sv-bg)" stroke="#1e2d4f"/>
-    <g class="card" style="animation-delay:0.08s" transform="translate(28, 28)">
+    <g transform="translate(28, 28)">
+      <g class="card" style="animation-delay:0.08s">
       <rect width="364" height="154" rx="14" fill="#0e1629" stroke="#1e2d4f"/>
       <rect x="20" y="0" width="52" height="2.5" rx="1.25" fill="url(#sv-tick)"/>
       <rect x="20" y="22" width="38" height="38" rx="10" fill="#14203b" stroke="#253860"/>
@@ -28,7 +29,9 @@
       <text class="d" x="20" y="108" font-size="13" fill="#8f9fb8">processos e centralizam a operação.</text>
       <text class="m" x="344" y="136" text-anchor="end" font-size="12" fill="#4f658e">01</text>
     </g>
-    <g class="card" style="animation-delay:0.16s" transform="translate(418, 28)">
+    </g>
+    <g transform="translate(418, 28)">
+      <g class="card" style="animation-delay:0.16s">
       <rect width="364" height="154" rx="14" fill="#0e1629" stroke="#1e2d4f"/>
       <rect x="20" y="0" width="52" height="2.5" rx="1.25" fill="url(#sv-tick)"/>
       <rect x="20" y="22" width="38" height="38" rx="10" fill="#14203b" stroke="#253860"/>
@@ -38,7 +41,9 @@
       <text class="d" x="20" y="108" font-size="13" fill="#8f9fb8">responsiva e pensada para acessibilidade.</text>
       <text class="m" x="344" y="136" text-anchor="end" font-size="12" fill="#4f658e">02</text>
     </g>
-    <g class="card" style="animation-delay:0.24s" transform="translate(808, 28)">
+    </g>
+    <g transform="translate(808, 28)">
+      <g class="card" style="animation-delay:0.24s">
       <rect width="364" height="154" rx="14" fill="#0e1629" stroke="#1e2d4f"/>
       <rect x="20" y="0" width="52" height="2.5" rx="1.25" fill="url(#sv-tick)"/>
       <rect x="20" y="22" width="38" height="38" rx="10" fill="#14203b" stroke="#253860"/>
@@ -48,7 +53,9 @@
       <text class="d" x="20" y="108" font-size="13" fill="#8f9fb8">estruturados para gerar conversão.</text>
       <text class="m" x="344" y="136" text-anchor="end" font-size="12" fill="#4f658e">03</text>
     </g>
-    <g class="card" style="animation-delay:0.32s" transform="translate(28, 202)">
+    </g>
+    <g transform="translate(28, 202)">
+      <g class="card" style="animation-delay:0.32s">
       <rect width="364" height="154" rx="14" fill="#0e1629" stroke="#1e2d4f"/>
       <rect x="20" y="0" width="52" height="2.5" rx="1.25" fill="url(#sv-tick)"/>
       <rect x="20" y="22" width="38" height="38" rx="10" fill="#14203b" stroke="#253860"/>
@@ -58,7 +65,9 @@
       <text class="d" x="20" y="108" font-size="13" fill="#8f9fb8">para campanhas, lançamentos e leads.</text>
       <text class="m" x="344" y="136" text-anchor="end" font-size="12" fill="#4f658e">04</text>
     </g>
-    <g class="card" style="animation-delay:0.40s" transform="translate(418, 202)">
+    </g>
+    <g transform="translate(418, 202)">
+      <g class="card" style="animation-delay:0.40s">
       <rect width="364" height="154" rx="14" fill="#0e1629" stroke="#1e2d4f"/>
       <rect x="20" y="0" width="52" height="2.5" rx="1.25" fill="url(#sv-tick)"/>
       <rect x="20" y="22" width="38" height="38" rx="10" fill="#14203b" stroke="#253860"/>
@@ -68,7 +77,9 @@
       <text class="d" x="20" y="108" font-size="13" fill="#8f9fb8">conectando APIs, planilhas e sistemas.</text>
       <text class="m" x="344" y="136" text-anchor="end" font-size="12" fill="#4f658e">05</text>
     </g>
-    <g class="card" style="animation-delay:0.48s" transform="translate(808, 202)">
+    </g>
+    <g transform="translate(808, 202)">
+      <g class="card" style="animation-delay:0.48s">
       <rect width="364" height="154" rx="14" fill="#0e1629" stroke="#1e2d4f"/>
       <rect x="20" y="0" width="52" height="2.5" rx="1.25" fill="url(#sv-tick)"/>
       <rect x="20" y="22" width="38" height="38" rx="10" fill="#14203b" stroke="#253860"/>
@@ -77,5 +88,6 @@
       <text class="d" x="20" y="88" font-size="13" fill="#8f9fb8">Backends resilientes em Java/Spring,</text>
       <text class="d" x="20" y="108" font-size="13" fill="#8f9fb8">PostgreSQL, migrações e Docker.</text>
       <text class="m" x="344" y="136" text-anchor="end" font-size="12" fill="#4f658e">06</text>
+    </g>
     </g>
 </svg>

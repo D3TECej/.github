@@ -112,11 +112,13 @@
     </g>
 
     <!-- Right: Floating Official D3TEC Vector Mark + Wordmark (no box background!) -->
-    <g class="r1" transform="translate(932, 74)">
-      <g transform="scale(0.45)">
+    <g transform="translate(932, 74)">
+      <g class="r1">
+        <g transform="scale(0.45)">
         <path fill="url(#d3-mark-grad)" fill-rule="evenodd" d="M45 0 L288 0 L319 28 L292 160 L224 210 L0 210 Z M98 27 L260 27 L252 66 L222 92 L238 116 L233 142 L192 181 L60 181 L73 131 L121 131 L115 155 L175 155 L189 141 L191 120 L183 106 L79 106 L84 81 L191 81 L203 68 L208 53 L90 53 Z"/>
       </g>
       <text class="d" x="72" y="128" text-anchor="middle" font-size="18" font-weight="700" fill="#eef4ff" letter-spacing="0.22em">D3TEC</text>
+      </g>
     </g>
 
     <!-- Bottom-right: Official D3TEC Mascot peeking from bottom edge -->
