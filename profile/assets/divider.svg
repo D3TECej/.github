@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="18" viewBox="0 0 1200 18" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="dv-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4f39f6" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#3b6cff" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#0095ff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    @keyframes dv-p { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+    .dot { animation: dv-p 3.2s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) { .dot { animation: none !important; opacity: 0.9 !important; } }
+  </style>
+  <rect x="0" y="8.25" width="1200" height="1.5" fill="url(#dv-line)"/>
+  <circle class="dot" cx="600" cy="9" r="3" fill="#5c9dff"/>
+</svg>
