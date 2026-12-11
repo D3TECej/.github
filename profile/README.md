@@ -1,17 +1,17 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="D3TEC — Sistemas sob medida. Do planejamento à entrega. Empresa Júnior de Ciência da Computação da UERN." />
+<img src="https://raw.githubusercontent.com/D3TECej/.github/main/profile/assets/hero.svg" width="100%" alt="D3TEC — Sistemas sob medida. Do planejamento à entrega. Empresa Júnior de Ciência da Computação da UERN." />
 
 <br><br>
 
-<a href="https://d3tec.com.br"><img src="./assets/btn-site.svg" width="23.5%" alt="Site oficial — d3tec.com.br" /></a>
-<a href="https://d3tec.com.br/cases"><img src="./assets/btn-cases.svg" width="23.5%" alt="Cases — projetos entregues" /></a>
-<a href="https://www.instagram.com/d3tec.ej/"><img src="./assets/btn-instagram.svg" width="23.5%" alt="Instagram — @d3tec.ej" /></a>
-<a href="mailto:d3tec.ej@uern.br"><img src="./assets/btn-contato.svg" width="23.5%" alt="Contato — d3tec.ej@uern.br" /></a>
+<a href="https://d3tec.com.br"><img src="https://raw.githubusercontent.com/D3TECej/.github/main/profile/assets/btn-site.svg" width="23.5%" alt="Site oficial — d3tec.com.br" /></a>
+<a href="https://d3tec.com.br/cases"><img src="https://raw.githubusercontent.com/D3TECej/.github/main/profile/assets/btn-cases.svg" width="23.5%" alt="Cases — projetos entregues" /></a>
+<a href="https://www.instagram.com/d3tec.ej/"><img src="https://raw.githubusercontent.com/D3TECej/.github/main/profile/assets/btn-instagram.svg" width="23.5%" alt="Instagram — @d3tec.ej" /></a>
+<a href="mailto:d3tec.ej@uern.br"><img src="https://raw.githubusercontent.com/D3TECej/.github/main/profile/assets/btn-contato.svg" width="23.5%" alt="Contato — d3tec.ej@uern.br" /></a>
 
 <br><br>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="https://raw.githubusercontent.com/D3TECej/.github/main/profile/assets/divider.svg" width="100%" alt="" />
 
 <br>
 
@@ -21,11 +21,11 @@
 
 <p>Desenvolvemos desde a presença digital até sistemas internos críticos —<br>sempre com código limpo, arquitetura sólida e foco no negócio.</p>
 
-<img src="./assets/services.svg" width="100%" alt="Serviços da D3TEC: Aplicações Web, Sites Institucionais, Lojas Virtuais, Landing Pages, Automações e Integrações, Arquitetura e Deploy." />
+<img src="https://raw.githubusercontent.com/D3TECej/.github/main/profile/assets/services.svg" width="100%" alt="Serviços da D3TEC: Aplicações Web, Sites Institucionais, Lojas Virtuais, Landing Pages, Automações e Integrações, Arquitetura e Deploy." />
 
 <br><br>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="https://raw.githubusercontent.com/D3TECej/.github/main/profile/assets/divider.svg" width="100%" alt="" />
 
 <br>
 
@@ -35,11 +35,11 @@
 
 <p>Sem caixa-preta: você acompanha cada etapa com entregas transparentes e documentação clara.</p>
 
-<img src="./assets/process.svg" width="100%" alt="Processo da D3TEC: Descoberta, Arquitetura, Desenvolvimento, Entrega e Evolução." />
+<img src="https://raw.githubusercontent.com/D3TECej/.github/main/profile/assets/process.svg" width="100%" alt="Processo da D3TEC: Descoberta, Arquitetura, Desenvolvimento, Entrega e Evolução." />
 
 <br><br>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="https://raw.githubusercontent.com/D3TECej/.github/main/profile/assets/divider.svg" width="100%" alt="" />
 
 <br>
 
@@ -61,11 +61,11 @@
 
 <br><br>
 
-<img src="./assets/marquee.svg" width="100%" alt="Stack tecnológica: Java, Spring Boot, React, JavaScript, TypeScript, Node.js, PostgreSQL, Redis, Docker e Flyway." />
+<img src="https://raw.githubusercontent.com/D3TECej/.github/main/profile/assets/marquee.svg" width="100%" alt="Stack tecnológica: Java, Spring Boot, React, JavaScript, TypeScript, Node.js, PostgreSQL, Redis, Docker e Flyway." />
 
 <br><br>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="https://raw.githubusercontent.com/D3TECej/.github/main/profile/assets/divider.svg" width="100%" alt="" />
 
 <br>
 
@@ -113,7 +113,7 @@
 
 <br>
 
-<a href="https://d3tec.com.br/contato"><img src="./assets/cta.svg" width="100%" alt="Vamos conversar? Tem um projeto em mente? Solicitar orçamento em d3tec.com.br/contato." /></a>
+<a href="https://d3tec.com.br/contato"><img src="https://raw.githubusercontent.com/D3TECej/.github/main/profile/assets/cta.svg" width="100%" alt="Vamos conversar? Tem um projeto em mente? Solicitar orçamento em d3tec.com.br/contato." /></a>
 
 <br><br>
 
