@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="384" viewBox="0 0 1200 384" role="img" aria-label="Serviços da D3TEC: Aplicações Web, Sites Institucionais, Lojas Virtuais, Landing Pages, Automações e Integrações, Arquitetura e Deploy">
+  <title>O que fazemos — D3TEC</title>
+  <defs>
+    <linearGradient id="sv-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#060911"/>
+    </linearGradient>
+    <linearGradient id="sv-tick" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6033ff"/>
+      <stop offset="100%" stop-color="#00a2ff"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .d { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; }
+    .m { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
+    @keyframes sv-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    .card { animation: sv-in 0.7s cubic-bezier(.2,.75,.3,1) both; }
+    @media (prefers-reduced-motion: reduce) { .card { animation: none !important; opacity: 1 !important; } }
+  </style>
+  <rect x="0.5" y="0.5" width="1199" height="383" rx="18" fill="url(#sv-bg)" stroke="#1e2d4f"/>
+    <g class="card" style="animation-delay:0.08s" transform="translate(28, 28)">
+      <rect width="364" height="154" rx="14" fill="#0e1629" stroke="#1e2d4f"/>
+      <rect x="20" y="0" width="52" height="2.5" rx="1.25" fill="url(#sv-tick)"/>
+      <rect x="20" y="22" width="38" height="38" rx="10" fill="#14203b" stroke="#253860"/>
+      <path d="M33 35l-4.5 5 4.5 5M43 35l4.5 5-4.5 5" fill="none" stroke="#5c9dff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <text class="d" x="70" y="46" font-size="16" font-weight="600" fill="#f3f7ff">Aplicações Web</text>
+      <text class="d" x="20" y="88" font-size="13" fill="#8f9fb8">Sistemas sob medida que automatizam</text>
+      <text class="d" x="20" y="108" font-size="13" fill="#8f9fb8">processos e centralizam a operação.</text>
+      <text class="m" x="344" y="136" text-anchor="end" font-size="12" fill="#4f658e">01</text>
+    </g>
+    <g class="card" style="animation-delay:0.16s" transform="translate(418, 28)">
+      <rect width="364" height="154" rx="14" fill="#0e1629" stroke="#1e2d4f"/>
+      <rect x="20" y="0" width="52" height="2.5" rx="1.25" fill="url(#sv-tick)"/>
+      <rect x="20" y="22" width="38" height="38" rx="10" fill="#14203b" stroke="#253860"/>
+      <circle cx="38" cy="40" r="8" fill="none" stroke="#5c9dff" stroke-width="1.7"/><path d="M30 40h16M38 32c2.5 2.5 2.5 13.5 0 16M38 32c-2.5 2.5-2.5 13.5 0 16" fill="none" stroke="#5c9dff" stroke-width="1.4"/>
+      <text class="d" x="70" y="46" font-size="16" font-weight="600" fill="#f3f7ff">Sites Institucionais</text>
+      <text class="d" x="20" y="88" font-size="13" fill="#8f9fb8">Presença digital profissional, rápida,</text>
+      <text class="d" x="20" y="108" font-size="13" fill="#8f9fb8">responsiva e pensada para acessibilidade.</text>
+      <text class="m" x="344" y="136" text-anchor="end" font-size="12" fill="#4f658e">02</text>
+    </g>
+    <g class="card" style="animation-delay:0.24s" transform="translate(808, 28)">
+      <rect width="364" height="154" rx="14" fill="#0e1629" stroke="#1e2d4f"/>
+      <rect x="20" y="0" width="52" height="2.5" rx="1.25" fill="url(#sv-tick)"/>
+      <rect x="20" y="22" width="38" height="38" rx="10" fill="#14203b" stroke="#253860"/>
+      <path d="M30 34h16l-1.5 9h-13zM34 46a1.5 1.5 0 1 0 0 .1M43 46a1.5 1.5 0 1 0 0 .1" fill="none" stroke="#5c9dff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+      <text class="d" x="70" y="46" font-size="16" font-weight="600" fill="#f3f7ff">Lojas Virtuais</text>
+      <text class="d" x="20" y="88" font-size="13" fill="#8f9fb8">E-commerces completos, seguros e</text>
+      <text class="d" x="20" y="108" font-size="13" fill="#8f9fb8">estruturados para gerar conversão.</text>
+      <text class="m" x="344" y="136" text-anchor="end" font-size="12" fill="#4f658e">03</text>
+    </g>
+    <g class="card" style="animation-delay:0.32s" transform="translate(28, 202)">
+      <rect width="364" height="154" rx="14" fill="#0e1629" stroke="#1e2d4f"/>
+      <rect x="20" y="0" width="52" height="2.5" rx="1.25" fill="url(#sv-tick)"/>
+      <rect x="20" y="22" width="38" height="38" rx="10" fill="#14203b" stroke="#253860"/>
+      <path d="M31 46l5-12 4 8 3-4 4 8" fill="none" stroke="#8e78ff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+      <text class="d" x="70" y="46" font-size="16" font-weight="600" fill="#f3f7ff">Landing Pages</text>
+      <text class="d" x="20" y="88" font-size="13" fill="#8f9fb8">Páginas de alta performance otimizadas</text>
+      <text class="d" x="20" y="108" font-size="13" fill="#8f9fb8">para campanhas, lançamentos e leads.</text>
+      <text class="m" x="344" y="136" text-anchor="end" font-size="12" fill="#4f658e">04</text>
+    </g>
+    <g class="card" style="animation-delay:0.40s" transform="translate(418, 202)">
+      <rect width="364" height="154" rx="14" fill="#0e1629" stroke="#1e2d4f"/>
+      <rect x="20" y="0" width="52" height="2.5" rx="1.25" fill="url(#sv-tick)"/>
+      <rect x="20" y="22" width="38" height="38" rx="10" fill="#14203b" stroke="#253860"/>
+      <path d="M39 32l-7 9h6l-1 7 7-9h-6z" fill="none" stroke="#8e78ff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+      <text class="d" x="70" y="46" font-size="16" font-weight="600" fill="#f3f7ff">Automações &amp; Integrações</text>
+      <text class="d" x="20" y="88" font-size="13" fill="#8f9fb8">Menos trabalho manual e mais eficiência</text>
+      <text class="d" x="20" y="108" font-size="13" fill="#8f9fb8">conectando APIs, planilhas e sistemas.</text>
+      <text class="m" x="344" y="136" text-anchor="end" font-size="12" fill="#4f658e">05</text>
+    </g>
+    <g class="card" style="animation-delay:0.48s" transform="translate(808, 202)">
+      <rect width="364" height="154" rx="14" fill="#0e1629" stroke="#1e2d4f"/>
+      <rect x="20" y="0" width="52" height="2.5" rx="1.25" fill="url(#sv-tick)"/>
+      <rect x="20" y="22" width="38" height="38" rx="10" fill="#14203b" stroke="#253860"/>
+      <rect x="30" y="33" width="16" height="14" rx="2.5" fill="none" stroke="#00a2ff" stroke-width="1.7"/><path d="M34 38h8M34 42h5" stroke="#00a2ff" stroke-width="1.6" stroke-linecap="round"/>
+      <text class="d" x="70" y="46" font-size="16" font-weight="600" fill="#f3f7ff">Arquitetura &amp; Deploy</text>
+      <text class="d" x="20" y="88" font-size="13" fill="#8f9fb8">Backends resilientes em Java/Spring,</text>
+      <text class="d" x="20" y="108" font-size="13" fill="#8f9fb8">PostgreSQL, migrações e Docker.</text>
+      <text class="m" x="344" y="136" text-anchor="end" font-size="12" fill="#4f658e">06</text>
+    </g>
+</svg>

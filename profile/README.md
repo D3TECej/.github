@@ -1,72 +1,130 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/D3TECej/.github/main/profile/assets/banner.jpg" alt="D3TEC — Desenvolvimento de sistemas" width="100%" />
+
+<img src="./assets/hero.svg" width="100%" alt="D3TEC — Sistemas sob medida. Do planejamento à entrega. Empresa Júnior de Ciência da Computação da UERN." />
+
+<br><br>
+
+<a href="https://d3tec.com.br"><img src="./assets/btn-site.svg" width="23.5%" alt="Site oficial — d3tec.com.br" /></a>
+<a href="https://d3tec.com.br/cases"><img src="./assets/btn-cases.svg" width="23.5%" alt="Cases — projetos entregues" /></a>
+<a href="https://www.instagram.com/d3tec.ej/"><img src="./assets/btn-instagram.svg" width="23.5%" alt="Instagram — @d3tec.ej" /></a>
+<a href="mailto:d3tec.ej@uern.br"><img src="./assets/btn-contato.svg" width="23.5%" alt="Contato — d3tec.ej@uern.br" /></a>
+
+<br><br>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+<br>
+
+`O QUE FAZEMOS`
+
+### Engenharia, design e resultado em cada entrega.
+
+<p>Desenvolvemos desde a presença digital até sistemas internos críticos —<br>sempre com código limpo, arquitetura sólida e foco no negócio.</p>
+
+<img src="./assets/services.svg" width="100%" alt="Serviços da D3TEC: Aplicações Web, Sites Institucionais, Lojas Virtuais, Landing Pages, Automações e Integrações, Arquitetura e Deploy." />
+
+<br><br>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+<br>
+
+`PROCESSO`
+
+### Como um projeto ganha vida na D3TEC.
+
+<p>Sem caixa-preta: você acompanha cada etapa com entregas transparentes e documentação clara.</p>
+
+<img src="./assets/process.svg" width="100%" alt="Processo da D3TEC: Descoberta, Arquitetura, Desenvolvimento, Entrega e Evolução." />
+
+<br><br>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+<br>
+
+`CASES`
+
+### Projetos reais em produção.
+
 </div>
 
-<h1 align="center">D3TEC</h1>
+| Projeto | Domínio | O que construímos |
+| :--- | :--- | :--- |
+| **[Projeto Esperança](https://d3tec.com.br/cases)** | Impacto Social · Web | Presença digital moderna, acessível e estruturada para instituição social. |
+| **[Sistema de Gestão AUA](https://d3tec.com.br/cases)** | Gestão · Web | Plataforma sob medida para controle de pagamentos e transporte estudantil. |
+| **[Sistema de Gestão ACEC](https://d3tec.com.br/cases)** | Gestão · Web | Sistema dedicado à organização e gestão operacional do transporte estudantil. |
 
-<p align="center">
-  <strong>Empresa Júnior de Ciência da Computação da UERN</strong><br />
-  Transformamos desafios reais em soluções digitais que geram resultado.
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://d3tec.com.br">Site</a> ·
-  <a href="https://d3tec.com.br/servicos">Serviços</a> ·
-  <a href="https://d3tec.com.br/cases">Cases</a> ·
-  <a href="https://d3tec.com.br/equipe">Equipe</a> ·
-  <a href="https://d3tec.com.br/contato">Contato</a>
-</p>
+<sub><a href="https://d3tec.com.br/cases">Ver todos os cases em d3tec.com.br/cases →</a></sub>
 
-<p align="center">
-  <a href="mailto:d3tec.ej@uern.br"><img src="https://img.shields.io/badge/E--mail-d3tec.ej%40uern.br-1f6feb?style=flat-square&logo=maildotru&logoColor=white" alt="E-mail" /></a>
-  <a href="https://www.instagram.com/d3tec.ej/"><img src="https://img.shields.io/badge/Instagram-%40d3tec.ej-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://d3tec.com.br"><img src="https://img.shields.io/badge/Site-d3tec.com.br-4F39F6?style=flat-square&logo=googlechrome&logoColor=white" alt="Site" /></a>
-</p>
+<br><br>
 
----
+<img src="./assets/marquee.svg" width="100%" alt="Stack tecnológica: Java, Spring Boot, React, JavaScript, TypeScript, Node.js, PostgreSQL, Redis, Docker e Flyway." />
 
-## Sobre a D3TEC
+<br><br>
 
-Somos a **D3TEC**, empresa júnior de Ciência da Computação da **UERN**. Unimos engenharia, design e visão acadêmica para desenvolver sistemas, sites e automações sob medida — do planejamento à entrega, com foco no resultado do negócio.
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-## O que fazemos
+<br>
 
-- **Sites institucionais** — presença digital profissional, responsiva e acessível.
-- **Lojas virtuais** — e-commerces completos, seguros e preparados para converter.
-- **Aplicações web sob medida** — sistemas que automatizam processos e centralizam informações.
-- **Landing pages** — páginas otimizadas para campanhas, lançamentos e captura de leads.
-- **Automações e integrações** — menos trabalho manual, mais eficiência na operação.
+`COMO TRABALHAMOS`
 
-## Tecnologias
+### Formatos pensados para a sua demanda.
 
-<p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Flyway-CC0200?style=flat-square&logo=flyway&logoColor=white" alt="Flyway" />
-</p>
+</div>
 
-## Cases
+<details open>
+<summary><b>Projeto sob medida</b> — sistemas web, portais e automações com escopo fechado</summary>
 
-Conheça alguns dos projetos que desenvolvemos com nossos clientes:
+<br>
 
-- [Projeto Esperança](https://d3tec.com.br/cases) — presença digital para uma instituição social.
-- [Sistema de Gestão AUA](https://d3tec.com.br/cases) — pagamentos e transporte estudantil.
-- [Sistema de Gestão ACEC](https://d3tec.com.br/cases) — gestão do transporte estudantil.
+- Levantamento de requisitos e definição clara de escopo
+- Prototipação de interface e modelagem de dados
+- Entregas parciais para validação ao longo do projeto
+- Deploy assistido e documentação para sua equipe
 
-[Ver todos os cases →](https://d3tec.com.br/cases)
+</details>
 
-## Fale com a gente
+<details>
+<summary><b>Presença digital &amp; conversão</b> — sites institucionais, landing pages e lojas virtuais</summary>
 
-Tem um desafio para resolver? A D3TEC pode ajudar.
+<br>
 
-- **Site:** [d3tec.com.br](https://d3tec.com.br)
-- **Contato:** [d3tec.com.br/contato](https://d3tec.com.br/contato)
-- **E-mail:** [d3tec.ej@uern.br](mailto:d3tec.ej@uern.br)
-- **Instagram:** [@d3tec.ej](https://www.instagram.com/d3tec.ej/)
+- Design responsivo com foco em velocidade e SEO técnico
+- Integração com WhatsApp, formulários e meios de pagamento
+- Estrutura pensada para autonomia na atualização de conteúdo
 
-<p align="center"><sub>Feito com dedicação pela equipe D3TEC.</sub></p>
+</details>
+
+<details>
+<summary><b>Por que desenvolver com uma Empresa Júnior?</b> — engenharia com base acadêmica na UERN</summary>
+
+<br>
+
+- Equipe de Ciência da Computação orientada por boas práticas de engenharia
+- Excelente custo-benefício com investimento revertido na formação técnica
+- Código versionado, transparente e entregue ao cliente
+
+</details>
+
+<div align="center">
+
+<br>
+
+<a href="https://d3tec.com.br/contato"><img src="./assets/cta.svg" width="100%" alt="Vamos conversar? Tem um projeto em mente? Solicitar orçamento em d3tec.com.br/contato." /></a>
+
+<br><br>
+
+<sub>
+
+**D3TEC** · Empresa Júnior de Ciência da Computação da UERN
+
+<br><br>
+
+[d3tec.com.br](https://d3tec.com.br) · [Serviços](https://d3tec.com.br/servicos) · [Cases](https://d3tec.com.br/cases) · [Equipe](https://d3tec.com.br/equipe) · [d3tec.ej@uern.br](mailto:d3tec.ej@uern.br) · [@d3tec.ej](https://www.instagram.com/d3tec.ej/)
+
+</sub>
+
+</div>

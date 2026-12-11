@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" role="img" aria-label="Vamos conversar? Tem um projeto em mente? Solicitar orçamento na D3TEC">
+  <title>Tem um projeto em mente? Solicitar orçamento — D3TEC</title>
+  <defs>
+    <linearGradient id="cta-spectrum" x1="0%" y1="12%" x2="100%" y2="88%">
+      <stop offset="0%" stop-color="#145cee"/>
+      <stop offset="52%" stop-color="#6a2ceb"/>
+      <stop offset="100%" stop-color="#ac07e6"/>
+    </linearGradient>
+    <radialGradient id="cta-white-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.2"/>
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="cta-trident-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#ffffff" opacity="0.55"/>
+    </pattern>
+    <clipPath id="cta-clip">
+      <rect width="1200" height="460" rx="28"/>
+    </clipPath>
+  </defs>
+  <style>
+    .cta-h { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif; }
+    @keyframes cta-aura { 0%, 100% { opacity: 0.75; transform: scale(1); } 50% { opacity: 1; transform: scale(1.07); } }
+    .aura { transform-origin: 1080px 40px; animation: cta-aura 9s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) { .aura { animation: none !important; opacity: 0.9 !important; } }
+  </style>
+
+  <g clip-path="url(#cta-clip)">
+    <rect width="1200" height="460" fill="url(#cta-spectrum)"/>
+    <circle class="aura" cx="1080" cy="40" r="280" fill="url(#cta-white-glow)"/>
+
+    <!-- Official D3TEC CtaTrident (variant="cta", tilted 28deg, bottom-right) -->
+    <g opacity="0.34" transform="translate(925, 495) rotate(28) scale(0.95) translate(-180, -540)">
+      <rect x="18" y="36" width="324" height="472" fill="url(#cta-trident-dots)" opacity="0.12"/>
+      <g fill="none" stroke="#ffffff" stroke-linecap="square" opacity="0.32">
+        <circle cx="180" cy="300" r="198" stroke-width="1.5" stroke-dasharray="3 12"/>
+        <circle cx="180" cy="286" r="232" stroke-width="1" stroke-dasharray="1 16" opacity="0.7"/>
+        <path d="M318 444 A192 192 0 0 1 248 520" stroke-width="2"/>
+        <path d="M42 164 A192 192 0 0 1 112 62" stroke-width="1.5" opacity="0.7"/>
+        <path d="M300 440 H250 L228 462 V500" stroke-width="2"/>
+        <path d="M62 420 H112 L132 400 V360" stroke-width="2"/>
+        <path d="M300 92 H252 L232 112 V152" stroke-width="2"/>
+        <path d="M60 300 H100 L120 280 V238" stroke-width="2"/>
+        <path d="M300 200 H262 L242 180 V140" stroke-width="2"/>
+        <path d="M62 96 H96 L116 76 V48" stroke-width="1.5" opacity="0.8"/>
+        <path d="M298 330 H268 L248 350 V392" stroke-width="1.5" opacity="0.8"/>
+      </g>
+      <g fill="#dbe6ff" opacity="0.65">
+        <circle cx="110" cy="250" r="4"/><circle cx="228" cy="500" r="4"/><circle cx="132" cy="360" r="4"/>
+        <circle cx="232" cy="152" r="4"/><circle cx="66" cy="120" r="3"/><circle cx="116" cy="48" r="3"/><circle cx="248" cy="392" r="3"/>
+      </g>
+      <g opacity="0.6">
+        <circle cx="120" cy="238" r="5" fill="none" stroke="#dbe6ff" stroke-width="1.5"/>
+        <circle cx="120" cy="238" r="1.8" fill="#ffffff"/>
+        <circle cx="242" cy="140" r="5" fill="none" stroke="#dbe6ff" stroke-width="1.5"/>
+        <circle cx="242" cy="140" r="1.8" fill="#ffffff"/>
+      </g>
+      <g>
+        <path d="M180 18 L326 138 V382 L180 502 L34 382 V138 Z" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-opacity="0.2"/>
+        <circle cx="180" cy="260" r="150" fill="none" stroke="#dbe6ff" stroke-width="1.5" stroke-dasharray="2 10" stroke-opacity="0.25"/>
+        <g fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-opacity="0.3">
+          <path d="M180 18 V6 M180 502 V514 M34 382 H20 M326 382 H340"/>
+          <path d="M180 88 V72 M92 150 L80 142 M268 150 L280 142"/>
+        </g>
+        <g fill="#ffffff" opacity="0.38">
+          <circle cx="180" cy="18" r="2.5"/><circle cx="180" cy="502" r="2.5"/><circle cx="34" cy="382" r="2.5"/><circle cx="326" cy="382" r="2.5"/>
+        </g>
+      </g>
+      <g>
+        <path d="M62 164 L76 182 L58 190 L48 172 Z" fill="#dbe6ff" opacity="0.65"/>
+        <path d="M300 196 L312 214 L294 222 L286 204 Z" fill="#ffffff" opacity="0.55"/>
+        <path d="M118 42 L128 58 L112 64 Z" fill="#ffffff" opacity="0.7"/>
+        <path d="M272 442 L284 456 L268 464 Z" fill="#dbe6ff" opacity="0.55"/>
+      </g>
+      <g transform="translate(14 16)" fill="none" stroke="#dbe6ff" stroke-width="26" stroke-linecap="square" stroke-linejoin="miter" opacity="0.45">
+        <path d="M180 540 V70"/>
+        <path d="M180 392 L128 350 L94 292 V108"/>
+        <path d="M180 392 L232 350 L266 292 V108"/>
+        <path d="M180 22 L206 80 H154 Z" fill="#dbe6ff" stroke="none"/>
+        <path d="M94 60 L118 112 H70 Z" fill="#dbe6ff" stroke="none"/>
+        <path d="M266 60 L290 112 H242 Z" fill="#dbe6ff" stroke="none"/>
+      </g>
+      <g fill="none" stroke="#ffffff" stroke-width="26" stroke-linecap="square" stroke-linejoin="miter">
+        <path d="M180 540 V70"/>
+        <path d="M180 392 L128 350 L94 292 V108"/>
+        <path d="M180 392 L232 350 L266 292 V108"/>
+      </g>
+      <g fill="#ffffff">
+        <path d="M180 22 L206 80 H154 Z"/>
+        <path d="M94 60 L118 112 H70 Z"/>
+        <path d="M266 60 L290 112 H242 Z"/>
+      </g>
+      <g>
+        <path d="M186 486 V86" fill="none" stroke="#dbe6ff" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+        <path d="M186 382 L134 340 L100 286 V120" fill="none" stroke="#dbe6ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+        <path d="M174 382 L226 340 L260 286 V120" fill="none" stroke="#dbe6ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+        <g stroke="#dbe6ff" stroke-width="3" stroke-linecap="round" opacity="0.42">
+          <path d="M162 432 H198"/><path d="M162 456 H198"/><path d="M162 480 H198"/>
+        </g>
+      </g>
+    </g>
+
+    <g>
+      <text class="cta-h" x="72" y="102" font-size="18" font-weight="600" fill="#e0ecff" letter-spacing="0.12em">VAMOS CONVERSAR?</text>
+      <text class="cta-h" x="72" y="182" font-size="58" font-weight="700" fill="#ffffff" letter-spacing="-0.02em">Tem um projeto em mente?</text>
+      <text class="cta-h" x="72" y="242" font-size="21" font-weight="400" fill="#ffffff" fill-opacity="0.96">Vamos transformar sua ideia em uma solução digital com tecnologia,</text>
+      <text class="cta-h" x="72" y="276" font-size="21" font-weight="400" fill="#ffffff" fill-opacity="0.96">planejamento e foco no resultado.</text>
+
+      <g transform="translate(72, 326)">
+        <rect width="292" height="64" rx="10" fill="#ffffff"/>
+        <text class="cta-h" x="34" y="39" font-size="19" font-weight="600" fill="#6a2ceb">Solicitar orçamento</text>
+        <path d="M242 32h16m0 0-6-6m6 6-6 6" fill="none" stroke="#6a2ceb" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+  </g>
+</svg>
