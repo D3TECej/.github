@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="66" viewBox="0 0 288 66" role="img" aria-label="Visitar site oficial d3tec.com.br">
+  <title>Site oficial — d3tec.com.br</title>
+  <defs>
+    <linearGradient id="bs-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4f39f6"/>
+      <stop offset="100%" stop-color="#0052ff"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="287" height="65" rx="12" fill="url(#bs-grad)"/>
+  <text x="22" y="29" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,sans-serif" font-size="15" font-weight="700" fill="#ffffff">Site oficial</text>
+  <text x="22" y="48" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#dbe6ff">d3tec.com.br</text>
+  <path d="M252 33h14m0 0-5.5-5.5M266 33l-5.5 5.5" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
